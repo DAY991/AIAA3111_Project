@@ -45,34 +45,3 @@ requirements-member-a.txt          A training and plotting dependencies
 ```
 
 The A output folder includes `grid_primary_common.csv` (primary paired comparison), `grid_primary_condition.csv` (each condition's surviving windows), `grid_results.csv` (full grid), `per_class_robustness.csv`, coverage tables, the key-seed summary, interaction contrasts, figures, and verification JSON. B outputs include 68 feature-drift rows, 24 group-drift rows, 240 permutation-repeat rows, 24 permutation summaries, 12 scenario mappings, and a three-paper evidence table. The repository manifest embeds B's original input and fold-model hashes and hashes the packaged small B outputs. A's handoff JSON records the original run identity and hashes of large local inputs, which are intentionally absent here.
-
-## Reproduction and data availability
-
-See the [reproduction guide](docs/reproduction.md) for a Python 3.12 environment, the original GeoLife source, exact artifact locations, and commands. Use [requirements.txt](requirements.txt) for CPU-only B work, or [requirements-member-a.txt](requirements-member-a.txt) for A training/plots after selecting a CPU or CUDA PyTorch wheel. **The published aggregate results are available immediately; full-data computation still requires the source data or compatible handoff artifacts, which are not Git files.** This update adds the missing A preparation, training, evaluation, verification, plotting and test entry points. It does not claim that a new full 54-fold experiment was run during publication.
-
-From this `GeoLife/` directory, the full-data A route is:
-
-```powershell
-python project/scripts/prepare_geolife.py --raw-root 'D:\datasets\Geolife Trajectories 1.3\Data'
-python tools/run_member_a.py --mode prepare --output-dir work/reproduced_a
-python tools/run_member_a.py --mode evaluate --threads 8 --output-dir work/reproduced_a --finalize-figures
-python project/scripts/make_deployment_figures.py --input-dir work/reproduced_a
-python tools/verify_member_a.py --input-dir work/reproduced_a
-python project/scripts/summarize_member_a.py --input-dir work/reproduced_a
-```
-
-The data script creates its output directory and refuses unrequested overwrites. Fresh A outputs are kept under ignored `work/reproduced_a/` instead of replacing archived tables. A fresh environment can create a new run identity. The preserved B permutation script deliberately binds to the original A run and its RF receipts; read the guide before attempting B recomputation against newly trained models. Original large handoff ZIPs and their checksums are described in `provenance/member_b_package_summary.json`.
-
-The original GeoLife dataset should be obtained from its authorized source under its applicable terms. Do not commit raw `.plt` trajectories, the processed `points.csv`, `reference_manifest.csv`, `windows.npz`, `support.npz`, `rf.joblib`, `gru.pt`, compressed per-window prediction CSVs, the local Python environment, or the original handoff directories. These files are large and can contain sensitive location traces or derived individual movement records. `.gitignore` is a guard; **inspect `git status` before every push**. Keep large private artifacts in a controlled local or institution-approved location. If access to them is required for assessment, arrange it through the course's approved channel rather than GitHub.
-
-## Academic and interpretation notes
-
-The [proposal](docs/Proposal.docx), experiment plan, source code, aggregate data, provenance, and [literature evidence](member_b/outputs/literature_evidence.csv) are included so that methods and claims can be checked. The three cited studies are used within the scope documented in that evidence table; the 12 [scenario mappings](member_b/outputs/scenario_mapping.csv) are illustrative stress cases, not calibrated battery-saving or urban-canyon measurements. The comparison is between these particular RF and GRU pipelines. Windows were built from known same-label segments, so this is an offline classification evaluation, not an end-to-end live mode-transition detector.
-
-**Disclosure for the final course submission:** AI assistance was used to help develop, inspect, organize, and draft parts of the code and written analysis. Group members must verify all reported numbers, source attributions, and claims, and adapt this disclosure to the actual work performed under the course requirements. Do not present generated text as independently authored experimental evidence.
-
-## Before publishing
-
-1. Review `docs/Proposal.docx` and the reports for participant names or other details the group does not wish to publish.
-2. Run `git status --short` and inspect staged files; verify that no raw data, model weights, per-window caches, or local environment folders appear.
-3. Add the final report and poster only after they are complete and checked against the aggregate tables.
