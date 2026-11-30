@@ -1,0 +1,4 @@
+historical_snapshot,source_report,source_sha256,key,value
+true,BASELINE.md,e11e61a03d793df10026e1f400758f4293b2e12cc3bd53eb6e809750547ba1f0,窗口长度,120s
+true,BASELINE.md,e11e61a03d793df10026e1f400758f4293b2e12cc3bd53eb6e809750547ba1f0,可用窗口数,11219
+true,BASELINE.md,e11e61a03d793df10026e1f400758f4293b2e12cc3bd53eb6e809750547ba1f0,评估协议,"Leave-One-User-Out (跨用户, proposal 4.5)"

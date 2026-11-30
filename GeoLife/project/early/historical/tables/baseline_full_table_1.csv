@@ -1,0 +1,3 @@
+historical_snapshot,source_report,source_sha256,table_section,模型,Accuracy,Macro-F1
+true,BASELINE_full.md,a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6,"Core A 基线结果 (全量数据, LOUO)",Random Forest (balanced),0.6674,0.6294
+true,BASELINE_full.md,a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6,"Core A 基线结果 (全量数据, LOUO)",XGBoost,0.6430,0.6019

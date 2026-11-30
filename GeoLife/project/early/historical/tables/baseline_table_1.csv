@@ -1,0 +1,3 @@
+historical_snapshot,source_report,source_sha256,table_section,指标,值
+true,BASELINE.md,e11e61a03d793df10026e1f400758f4293b2e12cc3bd53eb6e809750547ba1f0,"Core A 基线结果 (统计特征 + Random Forest, LOUO)",Accuracy,0.6949
+true,BASELINE.md,e11e61a03d793df10026e1f400758f4293b2e12cc3bd53eb6e809750547ba1f0,"Core A 基线结果 (统计特征 + Random Forest, LOUO)",Macro-F1,0.3388

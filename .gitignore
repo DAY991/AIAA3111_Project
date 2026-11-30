@@ -27,3 +27,19 @@ GeoLife/.member_b_libs/
 Thumbs.db
 GeoLife/docs/report_draft.pdf
 GeoLife/docs/report_review_notes.md
+
+# The only prose document published in this repository is the root guide.
+*.md
+*.markdown
+*.rst
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.odt
+*.rtf
+*.tex
+*.html
+*.htm
+!/README.md

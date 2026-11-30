@@ -33,6 +33,11 @@ plt.rcParams.update({
 
 
 def save(fig, name):
+    name = {
+        "coverage_f1_tradeoff.png": "7.coverage_f1_tradeoff.png",
+        "joint_degradation_interaction.png": "8.joint_degradation_interaction.png",
+        "keyword_result_strip.png": "9.keyword_result_strip.png",
+    }[name]
     fig.savefig(OUT / name, dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     print(f"created: {OUT / name}")
@@ -186,6 +191,7 @@ def create_interaction_heatmap():
 
     noise_levels = [5, 10, 20]
     downsample_levels = [5, 10]
+    vmax = max(float(df["interaction_percentage_points"].abs().max()), 1.0)
 
     fig, axes = plt.subplots(1, 2, figsize=(10.2, 5.2), constrained_layout=False)
 
@@ -196,9 +202,6 @@ def create_interaction_heatmap():
             columns="downsample_sec",
             values="interaction_percentage_points",
         ).reindex(index=noise_levels, columns=downsample_levels)
-
-        abs_max = float(max(abs(matrix.min().min()), abs(matrix.max().max())))
-        vmax = max(abs_max, 1.0)
 
         im = ax.imshow(matrix.values, cmap="RdBu_r", vmin=-vmax, vmax=vmax,
                        aspect="auto")

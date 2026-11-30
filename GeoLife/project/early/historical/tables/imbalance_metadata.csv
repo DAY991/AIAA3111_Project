@@ -1,0 +1,3 @@
+historical_snapshot,source_report,source_sha256,key,value
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,样本数,"90,120"
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,策略,none=无处理；class_weight=RF 内置平衡；sample_weight=逆频率权重；SMOTE=过采样到多数类

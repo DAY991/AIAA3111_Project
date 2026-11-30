@@ -1,0 +1,9 @@
+historical_snapshot,source_report,source_sha256,table_section,条件,保留率,RF Accuracy,RF Macro-F1,GRU Accuracy,GRU Macro-F1
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",clean,1.000,0.6674,0.6294,0.6705,0.6292
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",downsample_10s,0.798,0.3389,0.3630,0.5458,0.4909
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",downsample_30s,0.000,-,-,-,-
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",downsample_60s,0.000,-,-,-,-
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",noise_5m,1.000,0.4169,0.3964,0.4442,0.3815
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",noise_10m,1.000,0.3078,0.2389,0.3164,0.2834
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",noise_20m,1.000,0.2228,0.1462,0.2444,0.2363
+true,ROBUSTNESS.md,4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9,"鲁棒性实验结果 (test-only degradation, LOUO 54 折)",noise_50m,1.000,0.1759,0.1125,0.2019,0.2003

@@ -35,6 +35,15 @@ plt.rcParams.update({
 
 
 def save(fig, name):
+    names = {
+        "project_method_flowchart.png": "1.project_method_flowchart.png",
+        "class_distribution.png": "2.class_distribution.png",
+        "rf_speed_group_importance.png": "3.rf_speed_group_importance.png",
+        "mean_speed_feature_drift.png": "4.mean_speed_feature_drift.png",
+        "clean_per_class_performance.png": "5.clean_per_class_performance.png",
+        "noise_seed_uncertainty.png": "6.noise_seed_uncertainty.png",
+    }
+    name = names[name]
     fig.savefig(OUT / name, dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     print(f"created: {OUT / name}")
@@ -60,14 +69,14 @@ def create_method_flowchart():
     ax.axis("off")
 
     steps = [
-        (0.45, 2.55, 1.25, "GeoLife", "GPS trajectories"),
-        (2.10, 2.55, 1.35, "Label alignment", "5 modes"),
-        (3.85, 2.55, 1.50, "Same-label runs", "split points"),
-        (5.75, 2.55, 1.38, "120 s windows", ">=10 points"),
+        (0.45, 2.55, 1.25, "GeoLife", "GPS\ntrajectories"),
+        (2.10, 2.55, 1.35, "Label\nalignment", "5 modes"),
+        (3.85, 2.55, 1.50, "Same-label\nruns", "split points"),
+        (5.75, 2.55, 1.38, "120 s\nwindows", ">=10 points"),
         (7.53, 3.25, 1.65, "RF pipeline", "statistical features"),
         (7.53, 1.85, 1.65, "GRU pipeline", "sequences"),
-        (9.58, 2.55, 1.45, "LOUO", "48 held-out folds"),
-        (11.43, 2.55, 1.35, "Sampling x noise", "12-grid evaluation"),
+        (9.58, 2.55, 1.45, "LOUO", "54 held-out\nfolds"),
+        (11.43, 2.55, 1.35, "Sampling\nx noise", "12 paired\nconditions"),
     ]
 
     for x, y, width, title, subtitle in steps:
@@ -78,10 +87,10 @@ def create_method_flowchart():
         ax.add_patch(plt.Rectangle((x, y), width, 1.15, facecolor=face,
                                    edgecolor="#697786", linewidth=1.2,
                                    transform=ax.transData))
-        ax.text(x + width / 2, y + 0.72, title, ha="center", va="center",
-                fontsize=11, fontweight="bold", color="#243443")
-        ax.text(x + width / 2, y + 0.34, subtitle, ha="center", va="center",
-                fontsize=8.5, color="#66717C")
+        ax.text(x + width / 2, y + 0.76, title, ha="center", va="center",
+                fontsize=9, fontweight="bold", color="#243443")
+        ax.text(x + width / 2, y + 0.27, subtitle, ha="center", va="center",
+                fontsize=7.5, color="#66717C")
 
     arrow_kw = dict(arrowstyle="-|>", color="#7D8994", linewidth=1.4,
                     mutation_scale=13)
@@ -101,7 +110,7 @@ def create_method_flowchart():
     ax.text(6.55, 4.92, "Processing and Evaluation Pipeline", ha="center",
             fontsize=20, fontweight="bold", color="#243443")
     ax.text(6.55, 0.58,
-            "Label-aligned windows feed two fixed feature representations before leave-one-user-out evaluation.",
+            "54 LOUO folds; 48 users contribute scoring windows to the paired common-support comparison.",
             ha="center", fontsize=10.5, color="#66717C")
     save(fig, "project_method_flowchart.png")
 

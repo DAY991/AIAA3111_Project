@@ -1,0 +1,8 @@
+historical_snapshot,source_report,source_sha256,key,value
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,点数,"422,880"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,用户数,3
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,轨迹(文件)数,779
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,采样间隔(秒),"mean=4.91, median=2.00, p90=5.00"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,窗口总数,"23,287"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,可用窗口,"20,725"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,可用率,0.8900

@@ -1,0 +1,5 @@
+historical_snapshot,source_report,source_sha256,key,value
+true,BASELINE_full.md,a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6,窗口长度,120s
+true,BASELINE_full.md,a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6,可用样本,"90,120"
+true,BASELINE_full.md,a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6,折数,54 (Leave-One-User-Out)
+true,BASELINE_full.md,a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6,特征,17 个统计特征 (Core A)

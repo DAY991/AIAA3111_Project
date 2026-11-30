@@ -1,0 +1,4 @@
+historical_snapshot,source_report,source_sha256,key,value
+true,CORE_B.md,e583ad38bfc33378f8253f1ad2460ef5282a77ea6160755b343a386831e54f15,窗口长度,120s，序列长度: 128
+true,CORE_B.md,e583ad38bfc33378f8253f1ad2460ef5282a77ea6160755b343a386831e54f15,可用样本,"90,120"
+true,CORE_B.md,e583ad38bfc33378f8253f1ad2460ef5282a77ea6160755b343a386831e54f15,输入,"逐点 5 通道 (Δdist, speed, acc, heading, time_gap)，掩码处理不规则采样"

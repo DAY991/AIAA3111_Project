@@ -1,0 +1,7 @@
+historical_snapshot,source_report,source_sha256,table_section,类别,点数
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,"类别分布 (标签合并后, proposal 4.1)",walk,"185,397"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,"类别分布 (标签合并后, proposal 4.1)",bike,"9,903"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,"类别分布 (标签合并后, proposal 4.1)",bus,"178,998"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,"类别分布 (标签合并后, proposal 4.1)",car,"39,325"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,"类别分布 (标签合并后, proposal 4.1)",subway,"5,500"
+true,EDA.md,b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7,"类别分布 (标签合并后, proposal 4.1)",nan,"3,757"

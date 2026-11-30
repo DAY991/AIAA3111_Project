@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "kind": "historical_early_exploration_snapshots",
+  "not_new_experiment_results": true,
+  "source_reports_count": 9,
+  "source_figure_count": 8,
+  "interpretation": "Snapshots preserve old scores, captions and rounding. Stages used different data, windowing, label handling and dependency versions; a new rerun is not promised to match historical scores bit for bit.",
+  "tsne_scope": "The archived t-SNE is an in-sample exploratory representation visualization, not held-out classification or generalization evidence.",
+  "reports": [
+    {
+      "source_report": "BASELINE.md",
+      "source_sha256": "e11e61a03d793df10026e1f400758f4293b2e12cc3bd53eb6e809750547ba1f0",
+      "converted_outputs": [
+        {
+          "path": "tables/baseline_table_1.csv",
+          "n_rows": 2,
+          "sha256": "54305ef44eaf6e94ed49d646d259fe25ac7e589cb4f065322c2bc7fd1389d73b",
+          "section": "Core A 基线结果 (统计特征 + Random Forest, LOUO)"
+        },
+        {
+          "path": "tables/baseline_table_2.csv",
+          "n_rows": 5,
+          "sha256": "2d0dacf756582940b8b941d58053ec1affa378002e9e1aa4ca325e58aeba0738",
+          "section": "逐类 F1"
+        },
+        {
+          "path": "tables/baseline_metadata.csv",
+          "n_rows": 3,
+          "sha256": "4e6030d94f9a19dd0189e94f9beb5ea276b0598d14c0fbd41d321cc46ab516d3",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "BASELINE_full.md",
+      "source_sha256": "a54ed6e19fe027c3189616f8c323d080400c2af561d580942cc6d9461136bff6",
+      "converted_outputs": [
+        {
+          "path": "tables/baseline_full_table_1.csv",
+          "n_rows": 2,
+          "sha256": "1b18e7f49e23d32a82974dffdd081df4e46957bc2c435b85c0089a028655dcda",
+          "section": "Core A 基线结果 (全量数据, LOUO)"
+        },
+        {
+          "path": "tables/baseline_full_table_2.csv",
+          "n_rows": 5,
+          "sha256": "b9947c21fcaf164ced0f2ab0d57a31c76d7494d72c18af71f90d28eaba2ac3ad",
+          "section": "逐类 F1"
+        },
+        {
+          "path": "tables/baseline_full_metadata.csv",
+          "n_rows": 4,
+          "sha256": "811c9837c5aac01d28897181779ff7df6f70431df50fadc28831e8d6962008b4",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "CORE_B.md",
+      "source_sha256": "e583ad38bfc33378f8253f1ad2460ef5282a77ea6160755b343a386831e54f15",
+      "converted_outputs": [
+        {
+          "path": "tables/core_b_table_1.csv",
+          "n_rows": 2,
+          "sha256": "b2384890528d2cf6560ded8e594fce375ade386816df5dcedd279766127437d6",
+          "section": "Core B 序列模型结果 (LOUO 54 折)"
+        },
+        {
+          "path": "tables/core_b_table_2.csv",
+          "n_rows": 5,
+          "sha256": "dbfa377257ae5f4c23aed5715dc7260478f2e8e99c19097d8ba1aacbbb69e8ff",
+          "section": "逐类 F1"
+        },
+        {
+          "path": "tables/core_b_metadata.csv",
+          "n_rows": 3,
+          "sha256": "8ea7296bf1341b3d50be9eca0f02d33ab44ec45e3db80a11a72a86ec345a5147",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "EDA.md",
+      "source_sha256": "b80e19156fe05397a294adea26ede318c39c3a3068f8f36f9b409d950d696cb7",
+      "converted_outputs": [
+        {
+          "path": "tables/eda_table_1.csv",
+          "n_rows": 6,
+          "sha256": "2b7e39a6fa28606709df7cc16ab3290f9019ea6c16cf5d080fb84d34bf0a7772",
+          "section": "类别分布 (标签合并后, proposal 4.1)"
+        },
+        {
+          "path": "tables/eda_table_2.csv",
+          "n_rows": 8,
+          "sha256": "961cfa816c59d2d9ec976b5042ca263e1648e3b1d058540a304d85555d99844f",
+          "section": "退化后保留率 (comparability rule, 参考集=可用窗口)"
+        },
+        {
+          "path": "tables/eda_metadata.csv",
+          "n_rows": 7,
+          "sha256": "232895c0e27b191bc649ff6bcf25b24badc17efbe761c02b3ecc90ff2a5da69f",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "EDA_full.md",
+      "source_sha256": "3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db",
+      "converted_outputs": [
+        {
+          "path": "tables/eda_full_table_1.csv",
+          "n_rows": 6,
+          "sha256": "21a13cc3184b5df71dbe8245891cec4fc1169140ed19c3ce5f4e81b4ff6584ee",
+          "section": "类别分布 (标签合并后, proposal 4.1)"
+        },
+        {
+          "path": "tables/eda_full_table_2.csv",
+          "n_rows": 8,
+          "sha256": "9763685b0d20240d3c6c759fee8c302e2dc7761684c8fb19f1f8f01d72fbc2c7",
+          "section": "退化后保留率 (comparability rule, 参考集=可用窗口)"
+        },
+        {
+          "path": "tables/eda_full_metadata.csv",
+          "n_rows": 7,
+          "sha256": "f2be7afceb647d18df978b46bdc24791fef525f25e20ee75f63c8a5c2333de75",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "IMBALANCE.md",
+      "source_sha256": "134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1",
+      "converted_outputs": [
+        {
+          "path": "tables/imbalance_table_1.csv",
+          "n_rows": 6,
+          "sha256": "fdca7d59fc7b27503a95cc0a71d6b4732487eea08940838d5522d04831959724",
+          "section": "类别不均衡处理对比 (Core A, LOUO 54 折)"
+        },
+        {
+          "path": "tables/imbalance_table_2.csv",
+          "n_rows": 5,
+          "sha256": "0f35b9fa1c1e688f1d1ea0f89ecc74ee53b80ecc6aae51d7ce25949b8e8f2391",
+          "section": "逐类 F1"
+        },
+        {
+          "path": "tables/imbalance_metadata.csv",
+          "n_rows": 2,
+          "sha256": "05c8e7c30021a5c82dceed92465568ab71aaa154ff88756a2f669c0c40d0dd46",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "PILOT.md",
+      "source_sha256": "225c298320896c7538b193eac569cfe7789ea4842f4555f12365d7c0f062f96b",
+      "converted_outputs": [
+        {
+          "path": "tables/pilot_metadata.csv",
+          "n_rows": 6,
+          "sha256": "b2f97f691cf124523483ffb774b322ac04cb8666d0d017a5f32742ae73eed5ee",
+          "section": "original scalar metadata"
+        }
+      ]
+    },
+    {
+      "source_report": "ROBUSTNESS.md",
+      "source_sha256": "4b0b46eff2c08f49da63c5d71cee0b062e45137579768fd80f2bed6e93fab2e9",
+      "converted_outputs": [
+        {
+          "path": "tables/robustness_table_1.csv",
+          "n_rows": 8,
+          "sha256": "85912571c3eaed82a99e0b05c3d57fc7d12a94f3ebee3a8c5fcc8aa750bfadbb",
+          "section": "鲁棒性实验结果 (test-only degradation, LOUO 54 折)"
+        }
+      ]
+    },
+    {
+      "source_report": "WINDOW_SWEEP.md",
+      "source_sha256": "0a38660899568a74efa892141eb4d87c5e5ee12054337d90e6eb22935a250c4f",
+      "converted_outputs": [
+        {
+          "path": "tables/window_sweep_table_1.csv",
+          "n_rows": 4,
+          "sha256": "5fd5837a417b15477d954f60ae50333cb54c53694d52d32c285d7f54f1976247",
+          "section": "窗口长度扫描结果"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/class_distribution.png",
+      "sha256": "632a81a5b8b4a7b3c78310bfcce5168b38ce95d7d56d930c154bdc8761b42b36",
+      "source_file": "class_distribution.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/confusion_gru.png",
+      "sha256": "5c7f85c738950d53cc0273e0cc7b895e86da86030838a87914689ee157b5b702",
+      "source_file": "confusion_gru.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/confusion_rf.png",
+      "sha256": "c3bd4bd238b2949d8cee9142fc91fedd62ae1b8f6aae45f0483b125dcfc6cf4a",
+      "source_file": "confusion_rf.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/feature_importance.png",
+      "sha256": "fe0da32b5d2aa101e609dc03612abde116bf3bbdc41e606328fae44583bad91d",
+      "source_file": "feature_importance.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/per_class_f1.png",
+      "sha256": "0390d833f423a8332f870f57f5ccb23434fa05c219ad80e11fa49f0417c2b17b",
+      "source_file": "per_class_f1.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/robustness_curve.png",
+      "sha256": "dae4b81adc01293fd520c64a21ce02d63346836b33e61960f5c8e775dcfbd9c2",
+      "source_file": "robustness_curve.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/robustness_heatmap.png",
+      "sha256": "6940b33211221f86c65b92118d4ecc7b1021a4f908181d4053443f13fbe0e6d3",
+      "source_file": "robustness_heatmap.png",
+      "historical_snapshot": true,
+      "scope": "historical_scientific_figure_not_new_final_A_B_evidence"
+    },
+    {
+      "file": "figures/tsne_representation.png",
+      "sha256": "614a64ce1b9d416a72cfc65f441e7c65f160a4d23d90df4ce458282a5ad6a9b1",
+      "source_file": "tsne_representation.png",
+      "historical_snapshot": true,
+      "scope": "in_sample_exploratory_embedding_not_out_of_fold_generalization"
+    }
+  ]
+}

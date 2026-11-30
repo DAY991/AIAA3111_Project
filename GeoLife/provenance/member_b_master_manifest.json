@@ -55,35 +55,22 @@
       "bytes": 3361
     },
     {
-      "path": "member_b/outputs/literature_evidence.csv",
-      "sha256": "a9c26753085fabd2b01e99532e7e11b84a6717cf2cc74e8bfc62bf88bc99ddde",
-      "bytes": 2816
-    },
-    {
-      "path": "member_b/outputs/scenario_mapping.csv",
-      "sha256": "4571f4f9ff35e8e535ff7851fc1f3d9599c9813c95bd97c59d75295cba2f2b2c",
-      "bytes": 3770
-    },
-    {
       "path": "member_b/run_member_b_drift.py",
-      "sha256": "1033a5353547e57751474612d70f19841797b9240f70b505d77dac1fa17b2484",
-      "bytes": 6756
+      "sha256": "f744b4bdbc9f07e2640f96a237de46245d9f7909b544527e1d50ff424de6dda0",
+      "bytes": 12060
     },
     {
       "path": "member_b/run_member_b_permutation.py",
-      "sha256": "59043674c35cbf71a5d667daa09251b186e3896ade26a338df60bf7a1006bdcb",
-      "bytes": 7165
-    },
-    {
-      "path": "member_b/outputs/member_b_report_section.md",
-      "sha256": "65449bd187bc4b6c1fd0abf96b23dc15204426898a6c230990d19d0c81517a7c",
-      "bytes": 8909
+      "sha256": "f783b2bcd735d5fe5d2d1fd84dbd6c69001a9143e4eca75fdbc2f316cf650259",
+      "bytes": 11651
     }
   ],
   "notes": [
     "This repository manifest embeds the original analysis provenance and hashes the packaged small outputs and adapted scripts.",
     "Raw GPS points, reference-window arrays, per-window predictions, and model weights are excluded from GitHub.",
-    "Permutation repeats describe fixed-model shuffle variation, not user or training uncertainty."
+    "Permutation repeats describe fixed-model shuffle variation, not user or training uncertainty.",
+    "Repository cleanup on 2026-11-30 removed prose documents, scenario/literature prose tables and packaging utilities. This inventory lists only the retained scientific files; embedded original analysis provenance is unchanged.",
+    "B script hashes describe the portable CLI; archived result bytes and original computation provenance are preserved."
   ],
   "drift_provenance": {
     "status": "feature_drift_and_grouped_permutation_complete",

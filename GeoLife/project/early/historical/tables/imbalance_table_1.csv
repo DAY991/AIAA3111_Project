@@ -1,0 +1,7 @@
+historical_snapshot,source_report,source_sha256,table_section,模型,策略,Accuracy,Macro-F1
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,"类别不均衡处理对比 (Core A, LOUO 54 折)",RF,class_weight,0.6674,0.6294
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,"类别不均衡处理对比 (Core A, LOUO 54 折)",RF,smote,0.6666,0.6259
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,"类别不均衡处理对比 (Core A, LOUO 54 折)",XGBoost,sample_weight,0.6532,0.6176
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,"类别不均衡处理对比 (Core A, LOUO 54 折)",XGBoost,smote,0.6555,0.6162
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,"类别不均衡处理对比 (Core A, LOUO 54 折)",RF,none,0.6502,0.6070
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,"类别不均衡处理对比 (Core A, LOUO 54 折)",XGBoost,none,0.6430,0.6019

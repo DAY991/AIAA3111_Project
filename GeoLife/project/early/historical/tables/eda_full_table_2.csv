@@ -1,0 +1,9 @@
+historical_snapshot,source_report,source_sha256,table_section,condition,total,usable,retention
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",clean,92378,92378,1.0000
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",noise_5m,92378,92378,1.0000
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",noise_10m,92378,92378,1.0000
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",noise_20m,92378,92378,1.0000
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",noise_50m,92378,92378,1.0000
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",downsample_10s,92378,74441,0.8058
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",downsample_30s,92378,0,0.0000
+true,EDA_full.md,3e4360971ed3d84d8db8673bb0f76e80b32f563bf097a9c4409868531563e3db,"退化后保留率 (comparability rule, 参考集=可用窗口)",downsample_60s,92378,0,0.0000

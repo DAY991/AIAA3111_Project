@@ -1,0 +1,6 @@
+historical_snapshot,source_report,source_sha256,table_section,类别,RF+class_weight,RF+smote,XGBoost+sample_weight,XGBoost+smote,RF+none,XGBoost+none
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,逐类 F1,walk,0.7881,0.7834,0.7763,0.7750,0.7885,0.7831
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,逐类 F1,bike,0.7376,0.7345,0.7214,0.7175,0.7337,0.7176
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,逐类 F1,bus,0.6114,0.6180,0.5943,0.6011,0.5951,0.5808
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,逐类 F1,car,0.4881,0.5095,0.4801,0.4994,0.3982,0.4137
+true,IMBALANCE.md,134c55a7b8830fa2debf8d0f1f9b4b299225d83c5ef5fe06a3e730a624729aa1,逐类 F1,subway,0.5217,0.4842,0.5159,0.4880,0.5194,0.5146
